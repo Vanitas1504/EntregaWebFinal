@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-slate-100 text-slate-900 antialiased;
+    font-family: 'Aptos', 'Trebuchet MS', 'Segoe UI Variable', 'Noto Sans', sans-serif;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: 0 24px 60px -28px rgba(15, 23, 42, 0.5);
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .print\:hidden,
+  nav,
+  aside,
+  button,
+  .sticky,
+  .shadow-soft {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  section,
+  article,
+  .rounded-3xl,
+  .rounded-2xl {
+    border-color: #d1d5db !important;
+    box-shadow: none !important;
+  }
+}
