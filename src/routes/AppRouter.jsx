@@ -16,7 +16,7 @@ import { NotFoundPage } from '@/pages/NotFoundPage';
 
 export const AppRouter = () => {
   return (
-    <BrowserRouter basename="/EntregaFinalWeb">
+    <BrowserRouter basename="/EntregaWebFinal">
       <Routes>
         <Route element={<ProtectedRoute />}>
           <Route element={<AppLayout />}>
